@@ -175,24 +175,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.rijksmuseum.nl/en)
 - [Documentation](https://data.rijksmuseum.nl/)
+- [Sign up](https://www.rijksmuseum.nl/en/groups/register)
+- [Support](https://www.rijksmuseum.nl/en/support)
 - [Blog](https://www.rijksmuseum.nl/en/stories)
 - [Terms of service](https://www.rijksmuseum.nl/en/data/policy)
+- [Privacy policy](https://www.rijksmuseum.nl/en/footer/privacy-policy)
 - [GitHub](https://github.com/Rijksmuseum)
 
 ## API Evangelist rating
 
-**Kin Score 30.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 78.6 |
-| Contract quality | 31.2 |
+| Discoverability | 71.4 |
+| Contract quality | 35.4 |
 | Contract governance | 27.3 |
-| Operational transparency | 7.9 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 19.0 |
-| Access clarity | 28.9 |
+| Access clarity | 31.9 |
 
-**Agent readiness 26.6** — agent-aware
+**Agent readiness 28.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -202,7 +205,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | — |
+| Error Semantics | derived (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -215,8 +218,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Government & Public Sector
+**Regulatory alignment 14.7** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rijksmuseum/](https://apis.io/providers/rijksmuseum/).
 
